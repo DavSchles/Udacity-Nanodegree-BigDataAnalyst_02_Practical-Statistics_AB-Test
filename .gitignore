@@ -1,0 +1,23 @@
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# Python environment & cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.venv
+env/
+venv/
+bin/
+lib/
+
+# Anaconda / Conda
+.conda/
+conda-meta/
+
+# OS generated files (Mac & Windows)
+.DS_Store
+Thumbs.db
